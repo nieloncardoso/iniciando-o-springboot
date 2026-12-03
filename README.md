@@ -60,6 +60,8 @@ cd aulasspring
 
 Depois abra <http://localhost:8080/products>.
 
+Console do H2: <http://localhost:8080/h2-console> — JDBC URL `jdbc:h2:mem:testdb`, usuário `sa`, senha em branco.
+
 Exemplo de resposta de `GET /orders/1` (recortado):
 
 ```json
@@ -80,8 +82,6 @@ Exemplo de resposta de `GET /orders/1` (recortado):
 ```
 
 Próximo passo: criar os endpoints de escrita (POST/PUT/DELETE) e parar de devolver a senha do usuário no JSON.
-
-Console do H2: <http://localhost:8080/h2-console> — JDBC URL `jdbc:h2:mem:testdb`, usuário `sa`, senha em branco.
 
 ---
 
